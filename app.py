@@ -15,7 +15,7 @@ from flask import Flask
 # TELEGRAM CONFIG
 # ============================================================
 
-BOT_TOKEN = os.environ.get("TG_TOKEN"")
+BOT_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 bot = telebot.TeleBot(BOT_TOKEN)
 
 web_app = Flask(__name__)
