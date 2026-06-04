@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+*.txt
+!requirements.txt
+.DS_Store
+*.log
+live_proxies.txt
+proxy_index.txt
